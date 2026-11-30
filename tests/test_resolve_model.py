@@ -98,9 +98,15 @@ class TestResolver(unittest.TestCase):
         self.assertIn("neither an alias nor a model", str(ctx.exception))
 
     def test_an_old_registry_warns(self):
-        with env(**{**DAY, "CUTFORGE_TODAY": "2026-12-31"}):
+        # Past the stale line from the registry's own date: a fixed "today" stopped being old enough
+        # once the registry was re-read (2026-10-27, then 2026-12-01).
+        from datetime import date, timedelta
+        updated = REGISTRY["last_updated"]
+        later = (date.fromisoformat(updated) + timedelta(days=rm.STALE_REGISTRY_DAYS + 1)).isoformat()
+        # That day can fall after a speech pin's expiry, which is its own refusal; allow it here.
+        with env(**{**DAY, "CUTFORGE_TODAY": later, "CUTFORGE_ALLOW_EXPIRED_PINS": "1"}):
             got = rm.resolve_for_execution("latest-stt-sarvam")
-            self.assertTrue(any("last reviewed 2026-10-27" in w for w in got["warnings"]), got["warnings"])
+            self.assertTrue(any(f"last reviewed {updated}" in w for w in got["warnings"]), got["warnings"])
 
     def test_plant_the_saarika_default_is_not_something_the_registry_offers_as_current(self):
         models = {m["id"]: m for m in REGISTRY["models"]}

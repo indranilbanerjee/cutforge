@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.1.3] - 2026-12-01
+
+### The model registry, re-read at the vendors' pages
+
+Upgrading: nothing migrates.
+
+- Synced from Digital Marketing Pro 3.43.0 (vendor pages read 2026-12-01). Veo 3.1 and Veo 3.1 Fast on Vertex AI now retire "May 4, 2027 or later" (they said "November 17, 2026 or later"), and Google names `gemini-omni-1.2-flash` as the replacement.
+- `gpt-image-1.5` and `gpt-image-1-mini` shut down on 2026-12-01 and are marked retired; OpenAI names `gpt-image-2.6-sunburst` or `gpt-image-2.6-flare` as the replacement, both new entries, and `latest-image-openai` now resolves to `gpt-image-2.6-sunburst`. `gpt-image-2` is deprecated and shuts down on 2027-02-10.
+- Claude Sonnet 4.5 retired on 2026-11-30; Claude Opus 4.5 is deprecated and retires on 2027-01-22.
+
 ## [1.1.2] - 2026-10-28
 
 ### The registry names a Veo replacement for each service, and no key follows a redirect to another host

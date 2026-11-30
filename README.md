@@ -6,16 +6,16 @@ Say "make a film from our photos" and CutForge runs the job the way an editor wo
 
 Open-source video creation and editing plugin, **from raw footage to final cut**: **13 skills · 4 reviewer agents · a tested engine of 53 tools (Remotion, ffmpeg, Python) · 0 hooks · 0 MCP servers**. Built from a real 20-minute production and every mistake made in it. Installs on **Claude Code** (CLI + IDE), **Anthropic Cowork**, **OpenAI Codex**, **Cursor 2.5+**, **GitHub Copilot CLI**, **Google Antigravity 2.0**, **Hermes Agent**, **OpenClaw** and **Grok**, plus 35+ Agent Skills platforms. Created by [Indranil Banerjee](https://indranil.in) · [LinkedIn](https://www.linkedin.com/in/askneelnow/) · [X](https://x.com/askneelnow).
 
-[![Version](https://img.shields.io/badge/version-1.1.2-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.1.3-blue.svg)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Stars](https://img.shields.io/github/stars/indranilbanerjee/cutforge?style=flat&logo=github&color=yellow)](https://github.com/indranilbanerjee/cutforge/stargazers)
 [![Tests](https://img.shields.io/badge/tests-187%2F187%20passing-brightgreen.svg)](tests/)
-[![Platforms](https://img.shields.io/badge/platforms-9%20native%20%2B%2035%20Agent%20Skills-success.svg)](#supported-surfaces-v112)
+[![Platforms](https://img.shields.io/badge/platforms-9%20native%20%2B%2035%20Agent%20Skills-success.svg)](#supported-surfaces-v113)
 [![Engine](https://img.shields.io/badge/engine-Remotion%20%2B%20ffmpeg%20%2B%20Python-orange.svg)](#the-engine)
 
 [![Built by Indranil "Neel" Banerjee, Neelverse plugin suite. Sponsor this project](docs/assets/author-banner.svg)](https://github.com/sponsors/indranilbanerjee)
 
-> 🆕 **Just shipped: v1.1.2 (October 28, 2026). The model registry names a Veo replacement for each service, not one id that only one service serves.** The shut-down Veo preview has a different replacement on the Gemini API than on Vertex AI, and a retired-model message now names both with their service. A key sent to WaveSpeed, Sarvam, ElevenLabs or OpenAI no longer follows a redirect to another host. [Changelog](CHANGELOG.md)
+> 🆕 **Just shipped: v1.1.3 (December 1, 2026). The model registry, re-read at the vendors' pages.** Veo 3.1 on Vertex AI now retires May 4, 2027 or later, not November 2026, and Google names its replacement. Two retired OpenAI image models point to the new GPT Image 2.6 pair, and Claude Sonnet 4.5's retirement is recorded. [Changelog](CHANGELOG.md)
 
 ```bash
 # Install in Claude Code:
@@ -99,7 +99,7 @@ The amber steps are yours: the brief, the story, the look, the photo map, the bu
    /plugin install cutforge@neels-plugins
    ```
 
-   In Cowork, use the Plugins panel instead (Add marketplace, paste `indranilbanerjee/neels-plugins`, install CutForge). Other hosts are under [Supported surfaces](#supported-surfaces-v112).
+   In Cowork, use the Plugins panel instead (Add marketplace, paste `indranilbanerjee/neels-plugins`, install CutForge). Other hosts are under [Supported surfaces](#supported-surfaces-v113).
 2. **Prove the toolchain once.** Ask "start a CutForge demo project in D:/Films/demo", or run it yourself:
 
    ```bash
@@ -169,7 +169,7 @@ Four agents review work they did not build: `story-editor`, `film-qc-reviewer`, 
 
 CutForge was distilled from a 20-minute storybook film built end to end by Claude: seven look tests, two full cuts, 131 narration lines verified one by one, ten chapters rendered in resumable chunks and a 3.3 GB master delivered over a slow link. [`docs/lessons-learned.md`](docs/lessons-learned.md) records every mistake and the rule that now prevents it; [`docs/case-study.md`](docs/case-study.md) tells the production phase by phase, anonymised.
 
-## Supported surfaces (v1.1.2)
+## Supported surfaces (v1.1.3)
 
 | Platform | Install command | Manifest path | Status |
 |---|---|---|---|
@@ -207,7 +207,9 @@ CutForge was distilled from a 20-minute storybook film built end to end by Claud
 ```
 Projects keep their own copy of the engine, so an update never changes a film in progress. To bring a fix into a project, copy the changed tool from `engine/template/` into it.
 
-## Current Release (v1.1.2)
+## Current Release (v1.1.3)
+
+**v1.1.3:** The model registry, re-read at the vendors' pages on 2026-12-01. Veo 3.1 and Veo 3.1 Fast on Vertex AI now retire May 4, 2027 or later (they said November 17, 2026), and Google names `gemini-omni-1.2-flash` as the replacement. Two OpenAI image models shut down on 1 December and point to the new GPT Image 2.6 pair, and Claude Sonnet 4.5's retirement is recorded. [Changelog](CHANGELOG.md)
 
 **v1.1.2:** The model registry names a Veo replacement for each service, not one id that only one service serves. The mirrored registry's entry for the shut-down Veo preview named the Vertex AI replacement for everyone, so a Gemini API key holder was told to use a model their service does not list. The registry is mirrored from Digital Marketing Pro 3.40.0 with a replacement per service, and `resolve_model.py` prints each with its service. `SECURITY.md` names the supported minor (it said 1.0.x), a test rejects a skill, command or agent name that carries a hidden or direction-changing character, and the internal-reference scan catches a working role named after up to two words. The paid tools (image and video generation, speech to text, text to speech) send their keys so that a redirect cannot carry one to another host. [Changelog](CHANGELOG.md)
 
