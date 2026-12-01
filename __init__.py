@@ -28,7 +28,7 @@ logger = logging.getLogger("cutforge")
 
 PLUGIN_ROOT = Path(__file__).resolve().parent
 SKILLS_DIR = PLUGIN_ROOT / "skills"
-PLUGIN_VERSION = "1.1.3"
+PLUGIN_VERSION = "1.1.4"
 
 
 def _parse_skill_frontmatter(skill_md_path: Path) -> dict:

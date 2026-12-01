@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.1.4] - 2026-12-01
+
+### The model registry adds Claude Fable 5.2, and the Hermes line says what was tested
+
+Upgrading: nothing migrates.
+
+- The model registry, synced from Digital Marketing Pro 3.44.0 (Anthropic's models overview and model deprecations, read 2026-12-01): Claude Fable 5.2 and Claude Mythos 5.2 are new entries, both Active since 2026-11-09 with retirement not sooner than 2027-11-09. Mythos 5.2 is limited to organizations Anthropic has verified. Fable 5.1 left the latest-models table, so it is `supported`, not `current`. CutForge calls none of them by name.
+- `plugin.yaml` and `__init__.py` said "Tested against: Hermes Desktop v0.15.2"; they now say written for v0.15.2 and not re-tested on later Hermes releases.
+
 ## [1.1.3] - 2026-12-01
 
 ### The model registry, re-read at the vendors' pages
