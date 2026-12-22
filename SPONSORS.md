@@ -1,6 +1,7 @@
 # Sponsors
 
-These plugins are MIT-licensed, free to use commercially, and ship without telemetry.
+These plugins are free and open source, commercial use included, and ship without telemetry:
+Digital Marketing Pro, ContentForge and SocialForge under the AGPL-3.0, CutForge under MIT.
 What sponsorship pays for is the unglamorous half: provider API updates when a voice or
 AI service ships a breaking version, platform spec refreshes, compliance passes when
 guidance moves, and issue triage.
