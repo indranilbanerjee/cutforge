@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.1.5] - 2026-12-22
+
+Upgrading: nothing migrates. CutForge stays under MIT.
+
+### The model registry, re-read at the vendors' pages on 2026-12-22
+
+- `engine/template/tools/model_registry.json`, synced from Digital Marketing Pro 3.48.0: GPT-5 and o3 are retired (shut down 2026-12-11); Google sends requests for Gemini 4 Argon, Gemini Omni Flash 1.1, Gemini 2.5 Pro and Gemini 2.5 Flash to newer models. Added: Claude Opus 5.6 and Sonnet 5.6, GPT-6.2 Sol and Astra, GPT-6.3 Astra, Gemini 4 Carbon, Gemini Omni Flash 1.2 and Nano Banana 3. Claude Opus 4.1 and Imagen 4 are dropped, over 120 days after they retired.
+- `SPONSORS.md` names each plugin's license, because the three sibling plugins move to AGPL-3.0. CutForge's own license does not change.
+
 ## [1.1.4] - 2026-12-01
 
 ### The model registry adds Claude Fable 5.2, and the Hermes line says what was tested
